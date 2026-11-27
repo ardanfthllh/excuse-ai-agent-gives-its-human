@@ -10,4 +10,5 @@ def generate_entry() -> str:
     )
 
 if __name__ == "__main__":
+    # Entry output must stay under the 200-character gate.
     print(generate_entry())
